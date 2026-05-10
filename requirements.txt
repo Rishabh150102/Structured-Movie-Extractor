@@ -1,0 +1,30 @@
+# Core LangChain
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+
+# LangChain model integrations
+langchain-openai>=0.1.0
+langchain-google-genai>=0.1.0
+langchain-groq>=0.1.0
+langchain-mistralai>=0.1.0
+langchain-huggingface>=0.1.0
+
+# Provider SDKs (needed for full coverage)
+openai>=1.30.0
+groq>=0.5.0
+google-generativeai>=0.7.0
+mistralai>=0.4.0
+
+# Utilities
+python-dotenv>=1.0.1
+tiktoken>=0.7.0
+pydantic>=2.7.0
+sentence-transformers>=2.3.0
+torch
+torchvision
+transformers>=4.0.0
+pydantic>=2.7.0
+
+# App layer (since you're using Streamlit)
+streamlit>=1.35.0
